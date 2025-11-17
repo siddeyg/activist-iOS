@@ -1,0 +1,12 @@
+--- a/README.md
++++ b/README.md
+@@ -12,6 +12,8 @@
+
+ ### activist.org on iOS and iPadOS
+
+-This repository would contain the iOS and iPadOS version of activist. Developers interested in helping to port [activist](https://github.com/activist-org/activist) are invited to discuss the project in the [issues](https://github.com/activist-org/activist-iOS/issues).
++This repository is home to the iOS and iPadOS version of activist, currently in active planning and development. We are building the foundation for a native mobile app that will bring the activist.org platform to millions of Apple device users.
++
++The project features comprehensive [documentation](docs/) including architecture plans, setup guides, and a detailed roadmap. Developers interested in contributing are invited to explore the [documentation](docs/INDEX.md), check out [good first issues](https://github.com/activist-org/activist-iOS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), and join the discussion in the [issues](https://github.com/activist-org/activist-iOS/issues).
+
+ Thanks for your interest in contributing!
